@@ -34,6 +34,14 @@ Mean results for LTC and AM-LTC from Table 1. The paper reports separate compari
 | Power | MAE ↓ | 0.0151 | **0.013** |
 | Traffic | MAE ↓ | 0.144 | **0.141** |
 
+### Final-step state transitions
+
+Paper Figure 4 compares Cheetah and Gesture in PCA space. The top row shows the baseline LTC's transition from the previous to the final hidden state. The bottom row shows AM-LTC's correction from the provisional to the final hidden state at the same timestep.
+
+<p align="center">
+  <a href="docs/images/final-step-state-transitions.jpg"><img src="docs/images/final-step-state-transitions.jpg" alt="PCA plots for Cheetah and Gesture. The top row shows LTC final recurrent transitions. The bottom row shows AM-LTC memory-induced corrections over the energy landscape." width="840"></a>
+</p>
+
 ## Setup
 
 From the repository checkout, create a Python 3.10+ environment and install the package. The pinned Hopfield dependency uses Git.
