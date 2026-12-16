@@ -29,5 +29,8 @@ viz = ["matplotlib>=3.10,<4"]
 [project.scripts]
 am-ltc = "am_ltc.cli:main"
 
+[project.urls]
+Paper = "https://doi.org/10.1007/978-3-032-38401-0_14"
+
 [tool.setuptools.packages.find]
 where = ["src"]

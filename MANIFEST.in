@@ -1,1 +1,3 @@
 include CITATION.cff
+include requirements.txt
+include docs/images/architecture.png
