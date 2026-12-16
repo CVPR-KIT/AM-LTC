@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "am-ltc"
+version = "0.1.0"
+description = "Memory-Induced Attractor Dynamics in Liquid Time-Constant Networks"
+readme = "README.md"
+requires-python = ">=3.10"
+license-files = ["LICENSES/*", "NOTICE.md"]
+authors = [
+  { name = "Bishal Ranjan Swain" },
+  { name = "Jaeyeon Hwang" },
+  { name = "Jaepil Ko" },
+]
+dependencies = [
+  "numpy>=2.2,<3",
+  "pandas>=2.3,<4",
+  "torch>=2.9,<3",
+  "hopfield-layers @ git+https://github.com/ml-jku/hopfield-layers.git@f56f929c95b77a070ae675ea4f56b6d54d36e730",
+]
+
+[project.optional-dependencies]
+mnist = ["torchvision>=0.24,<1"]
+tracking = ["wandb>=0.26,<1"]
+viz = ["matplotlib>=3.10,<4"]
+
+[project.scripts]
+am-ltc = "am_ltc.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

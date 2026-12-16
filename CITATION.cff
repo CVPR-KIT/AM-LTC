@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: Please cite the ICANN paper if you use AM-LTC.
+title: Memory-Induced Attractor Dynamics in Liquid Time-Constant Networks
+type: software
+authors:
+  - given-names: Bishal Ranjan
+    family-names: Swain
+  - given-names: Jaeyeon
+    family-names: Hwang
+  - given-names: Jaepil
+    family-names: Ko
+preferred-citation:
+  type: conference-paper
+  title: Memory-Induced Attractor Dynamics in Liquid Time-Constant Networks
+  authors:
+    - given-names: Bishal Ranjan
+      family-names: Swain
+    - given-names: Jaeyeon
+      family-names: Hwang
+    - given-names: Jaepil
+      family-names: Ko
+  conference:
+    name: International Conference on Artificial Neural Networks
+  year: 2026
